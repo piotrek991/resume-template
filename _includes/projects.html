@@ -7,6 +7,7 @@
         {% if p.url %}<a href="{{ p.url }}">{{ p.name }} {% include icon.html name="external" %}</a>{% else %}{{ p.name }}{% endif %}
       </h3>
       <p class="card-text">{{ p.description }}</p>
+      {% if p.bullets %}<ul class="bullets card-bullets">{% for b in p.bullets %}<li>{{ b }}</li>{% endfor %}</ul>{% endif %}
       <ul class="tags">{% for t in p.tech %}<li class="tag">{{ t }}</li>{% endfor %}</ul>
     </article>
     {% endfor %}

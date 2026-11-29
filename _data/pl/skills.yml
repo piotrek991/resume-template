@@ -9,9 +9,9 @@ categories:
   - name: "Chmura i platformy danych"
     items:
       - name: "GCP"
-        detail: "Struktury hurtowni i alokacja kosztów w BigQuery, GKE, Cloud Storage, IAM."
+        detail: "Google Cloud Platform: struktury hurtowni i alokacja kosztów w BigQuery, Google Kubernetes Engine, Cloud Storage, IAM."
       - name: "DataHub"
-        detail: "Metadane, lineage, słowniki biznesowe, domeny."
+        detail: "Katalog danych i data governance: metadane, lineage, słowniki biznesowe, domeny."
       - name: "Apache Spark / Databricks"
         detail: "PySpark i DataFrame API na studiach podyplomowych i w projektach własnych."
       - name: "Kafka · Elasticsearch"
@@ -23,6 +23,8 @@ categories:
         detail: "Złożone triggery, funkcje i procedury; optymalizacja wydajności."
       - name: "Dialekty SQL"
         detail: "PL/pgSQL, PL/SQL, T-SQL, GoogleSQL."
+      - name: "Hurtownie danych · Modelowanie danych"
+        detail: "Pipeline'y danych ETL/ELT, struktury hurtowni i tabele wymiarów w BigQuery i PostgreSQL."
 
   - name: "Programowanie"
     items:
@@ -42,7 +44,7 @@ categories:
       - name: "Terraform · Nginx"
         detail: "Deklaracje zasobów; reverse / sidecar proxy."
       - name: "AutomateNow"
-        detail: "Workflowy codziennego przetwarzania danych."
+        detail: "Orkiestracja wsadowa workflowów codziennego przetwarzania danych."
 
   - name: "Analityka i BI"
     items:
@@ -51,6 +53,4 @@ categories:
       - name: "Oracle APEX"
         detail: "Dashboardy raportowe."
 
-# Krótkie linie pod kategoriami umiejętności
-soft: [Szybka nauka, Myślenie analityczne, Jasna komunikacja, Odpowiedzialność za zadania]
 languages: [Angielski – B2/C1, Polski – ojczysty]

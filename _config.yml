@@ -1,5 +1,5 @@
 # Site settings
-title: "Piotr Szewczul — CV"
+title: "Piotr Szewczul | CV"
 description: "Data Engineer · ETL Engineer · Python Developer. GCP, BigQuery, PostgreSQL, Python, Kubernetes."
 url: "https://piotrek991.github.io"
 baseurl: "/resume-template"

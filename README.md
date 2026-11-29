@@ -1,4 +1,4 @@
-# Piotr Szewczul — CV
+# Piotr Szewczul | CV
 
 Bilingual (EN / PL) CV built with Jekyll and hosted on GitHub Pages.
 

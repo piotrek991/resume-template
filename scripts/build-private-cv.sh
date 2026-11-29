@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Build private PDF CVs (with phone number) into pdfCvs/ — never published.
+# Build private PDF CVs (with phone number) into pdfCvs/: never published.
 #
 # Private values live in _config.private.yml (git-ignored), e.g.:
 #   author:

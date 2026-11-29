@@ -1,4 +1,4 @@
-# Work experience — newest first.
+# Work experience: newest first.
 # Fields: company, position, start, end, intro, tech (list), highlights (title, summary, bullets)
 # Order highlights strongest-first; recruiters often read only the first one or two.
 - company: "PKO Bank Polski S.A."
@@ -6,42 +6,30 @@
   start: "06.2024"
   end: "Present"
   intro: >-
-    Data warehouse, data-loading framework, metadata platform and internal automation on GCP.
+    ETL data pipelines, data warehouse, data-loading framework, data catalog and internal automation on GCP.
     Regularly assigned to projects introducing new technologies such as DataHub and LDAP integration.
   tech: [BigQuery, GKE, PostgreSQL, Python, DataHub, Kafka, Elasticsearch, Helm, Docker, GitLab CI/CD, Ansible, Apache Superset, Terraform, Flask, Nginx]
   highlights:
-    - title: "DataHub Platform Development"
-      summary: "Co-built an enterprise metadata platform integrating 4 internal systems and 10,000+ objects."
+    - title: "Data Catalog & Governance Platform"
+      summary: "Co-built an enterprise DataHub data catalog and data governance platform integrating 4 internal systems and 10,000+ objects."
       bullets:
-        - "Built data lineage between objects based on BigQuery/Oracle procedures and Informatica workflows."
+        - "Built data lineage between objects based on BigQuery and Oracle procedures and Informatica workflows."
         - "Automated creation of Structured Properties, Tags, Business Glossaries and Domains."
-        - "Deployed to GKE with Helm charts and custom, hardened Docker images."
-        - "Tuned performance via Kafka topic partitioning, Elasticsearch index sharding and environment configuration."
-        - "Added an Nginx sidecar proxy to the frontend that fixed search bugs by rewriting specific API requests."
-        - "Built a Flask site giving direct access to object documentation from the DataHub UI, and a GitLab CI/CD workflow converting Excel documentation to HTML."
+        - "Deployed to GKE with Helm charts and hardened Docker images; tuned performance via Kafka topic partitioning and Elasticsearch index sharding."
+        - "Fixed frontend search bugs with an Nginx sidecar proxy; built a Flask documentation site and a GitLab CI/CD workflow converting Excel documentation to HTML."
     - title: "Data Warehousing & Cost Allocation"
       summary: "Bank-wide BigQuery chargeback for every department using the GCP BigQuery platform."
       bullets:
-        - "Designed an automated process allocating BigQuery storage and compute costs to departments, combining LDAP/IAM group membership with BigQuery metadata."
-        - "Built an Apache Superset dashboard giving business units visibility of their cloud spend."
-        - "Maintained data warehouse structures in BigQuery and built metadata ingestion for an internal framework automating data file processing."
-    - title: "PostgreSQL Data Loading Framework"
-      summary: "Triggers, procedures and functions managing process metadata."
+        - "Designed an automated data pipeline allocating BigQuery storage and compute costs to departments, combining LDAP and IAM group membership with BigQuery metadata."
+        - "Built an Apache Superset dashboard giving business units visibility of their cloud spend; led the Superset platform upgrade with Ansible-based deployments."
+        - "Maintained data warehouse structures and data models in BigQuery and built metadata ingestion for an internal framework automating data file processing."
+    - title: "Data Loading Framework & Automation"
+      summary: "Batch ETL framework in PostgreSQL and Python tooling for internal workflows."
       bullets:
         - "Refactored and optimized core procedures and functions, making selected processing steps up to 10x faster."
-        - "Implemented audit triggers on dimension tables logging inserts, updates and deletes."
-        - "Built post-load triggers that calculate next run dates and verify process dependencies."
-    - title: "Python Process Automation"
-      summary: "Tools and standalone binaries for internal workflows."
-      bullets:
-        - "Automated deployment of Superset charts and dashboards via its REST API."
-        - "LDAP group export for GCP IAM group mapping; Service Account key-expiry monitor with e-mail alerts."
-        - "Parser syncing GCP Terraform object declarations into PostgreSQL; Excel-to-HTML converter uploading to GCS buckets."
-    - title: "Apache Superset"
-      summary: "Led the platform upgrade."
-      bullets:
-        - "Wrote Ansible tasks for dashboard deployment and updated deployment definitions for newer versions."
-        - "Built dashboards, charts and datasets."
+        - "Added an audit trail on dimension tables and post-load triggers that schedule next runs and verify process dependencies."
+        - "Built Service Account key-expiry monitoring with e-mail alerts and an LDAP export for GCP IAM group mapping."
+        - "Automated Superset chart and dashboard deployment via REST API; built a parser syncing GCP Terraform declarations into PostgreSQL."
 
 - company: "DXC Technology"
   position: "Database Developer"

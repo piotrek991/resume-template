@@ -1,4 +1,4 @@
-# Certyfikaty — karty z odznakami w górnej części CV.
+# Certyfikaty: karty z odznakami w górnej części CV.
 # image: ścieżka w /images/certs ; issued/expires: dowolny tekst (pomiń, jeśli nieznane)
 - name: "Professional Data Engineer"
   issuer: "Google Cloud"

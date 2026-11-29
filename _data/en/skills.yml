@@ -9,9 +9,9 @@ categories:
   - name: "Cloud & Data Platforms"
     items:
       - name: "GCP"
-        detail: "BigQuery warehouse structures and cost allocation, GKE, Cloud Storage, IAM."
+        detail: "Google Cloud Platform: BigQuery warehouse structures and cost allocation, Google Kubernetes Engine, Cloud Storage, IAM."
       - name: "DataHub"
-        detail: "Metadata, lineage, business glossaries, domains."
+        detail: "Data catalog and data governance: metadata, lineage, business glossaries, domains."
       - name: "Apache Spark / Databricks"
         detail: "PySpark and DataFrame API, used in postgraduate studies and personal projects."
       - name: "Kafka · Elasticsearch"
@@ -23,6 +23,8 @@ categories:
         detail: "Complex triggers, functions and procedures; performance optimization."
       - name: "SQL dialects"
         detail: "PL/pgSQL, PL/SQL, T-SQL, GoogleSQL."
+      - name: "Data warehousing · Data modeling"
+        detail: "ETL/ELT data pipelines, warehouse structures and dimension tables in BigQuery and PostgreSQL."
 
   - name: "Programming"
     items:
@@ -42,7 +44,7 @@ categories:
       - name: "Terraform · Nginx"
         detail: "Resource declarations; reverse / sidecar proxy."
       - name: "AutomateNow"
-        detail: "Workflows for daily data processing."
+        detail: "Batch orchestration of daily data processing workflows."
 
   - name: "Analytics & BI"
     items:
@@ -51,6 +53,4 @@ categories:
       - name: "Oracle APEX"
         detail: "Reporting dashboards."
 
-# Short lines shown under the skill categories
-soft: [Fast learner, Analytical thinking, Clear communication, Ownership]
 languages: [English – B2/C1, Polish – native]

@@ -1,24 +1,16 @@
-# Projekty własne (url opcjonalny)
-- name: "Agregator ofert pracy"
-  tech: [Python, Playwright, SQLite, Windows Task Scheduler]
-  description: "Codzienny scraper ofert z LinkedIn i Just Join IT: scoring względem mojego profilu, minimalnego wynagrodzenia i typu pracodawcy, historia w SQLite, codzienne maile i podsumowanie najlepszych ofert 2x w tygodniu."
-
+# Projekty własne (url opcjonalny, bullets opcjonalne: maks. 3 krótkie linie)
 - name: "Cars Market Analysis"
-  url: https://github.com/piotrek991/Cars-Market-Analysis
-  tech: [Python, Apache Spark, PySpark, Docker]
-  description: "Scrapowanie danych z rynku motoryzacyjnego do analizy rozproszonej na klastrze Spark przez PySpark API."
+  tech: [Python, Apache Spark, PySpark, Docker, Parquet, Pandas]
+  description: "Wsadowy pipeline danych z rynku samochodów używanych."
+  bullets:
+    - "Scraper z ładowaniem przyrostowym: do dziennych CSV trafiają tylko nowe oferty."
+    - "Job PySpark na klastrze Spark w Dockerze: schemat, czyszczenie, liczniki godzinowe, agregacje cube."
+    - "Wynik w Parquet partycjonowanym po dacie."
 
 - name: "E-Commerce Product Watcher"
-  url: https://github.com/piotrek991/Watcher-Ecommerce
-  tech: [Python, PostgreSQL, Kafka, Docker]
-  description: "Śledzenie produktów w e-commerce; triggery w bazie wykrywają i logują zmiany atrybutów."
-
-- name: "Football Data Extraction & Analysis"
-  url: https://github.com/piotrek991/Football-Data-Extraction
-  tech: [Python, Polars]
-  description: "Pobieranie statystyk zawodników i lig; Polars do szybkiego przetwarzania i eksportu do wielu formatów."
-
-- name: "Hotel Offers Analysis Tool"
-  url: https://github.com/piotrek991/Hotel-Offers-Analysis
-  tech: [Python, Docker]
-  description: "Monitoruje oferty hotelowe, wybiera najkorzystniejsze i wysyła podsumowanie e-mailem."
+  tech: [Python, asyncio, PostgreSQL, Kafka, Docker]
+  description: "Event-driven śledzenie zmian cen i dostępności w ofertach e-commerce."
+  bullets:
+    - "Asynchroniczny scraper, upsert produktów z atrybutami JSONB do PostgreSQL."
+    - "Lista obserwowanych atrybutów w PostgreSQL; zmiany publikowane do Kafki."
+    - "Consumer Kafki wysyłający alerty e-mail."

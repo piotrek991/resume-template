@@ -29,7 +29,7 @@
       <ul class="social-icons">
         {% if site.author.github %}<li><a class="social-icon" href="{{ site.author.github }}" title="GitHub" aria-label="GitHub">{% include icon.html name="github" %}</a></li>{% endif %}
         {% if site.author.linkedin %}<li><a class="social-icon" href="{{ site.author.linkedin }}" title="LinkedIn" aria-label="LinkedIn">{% include icon.html name="linkedin" %}</a></li>{% endif %}
-        {%- comment -%} Link back to the online CV — shown only in print/PDF {%- endcomment -%}
+        {%- comment -%} Link back to the online CV: shown only in print/PDF {%- endcomment -%}
         <li class="print-only-inline"><a class="social-icon" href="{{ page.url | absolute_url }}" title="{{ '/' | absolute_url | remove: 'https://' | remove: 'http://' }}" aria-label="Online CV">{% include icon.html name="globe" %}</a></li>
       </ul>
 

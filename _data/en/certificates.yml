@@ -1,4 +1,4 @@
-# Certificates — shown as badge cards near the top of the CV.
+# Certificates: shown as badge cards near the top of the CV.
 # image: path under /images/certs ; issued/expires: free text (omit if unknown)
 - name: "Professional Data Engineer"
   issuer: "Google Cloud"
