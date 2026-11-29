@@ -3,7 +3,7 @@
 
   <div class="skill-grid">
     {% for cat in d.skills.categories %}
-    <details class="expandable skill-cat">
+    <details class="expandable skill-cat" open>
       <summary><span class="expandable-title">{{ cat.name }}</span></summary>
       <dl class="skill-list">
         {% for s in cat.items %}
