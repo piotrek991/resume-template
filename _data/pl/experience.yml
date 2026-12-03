@@ -1,5 +1,5 @@
 # Doświadczenie zawodowe: od najnowszego.
-# Pola: company, position, start, end, intro, tech (lista), highlights (title, summary, bullets)
+# Pola: company, position, start, end, intro, highlights (title, summary, bullets)
 # Najmocniejsze obszary na początku: rekruter często czyta tylko pierwszy lub dwa.
 - company: "PKO Bank Polski S.A."
   position: "ETL Developer | Data Engineer"
@@ -7,15 +7,14 @@
   end: "Obecnie"
   intro: >-
     Pipeline'y danych ETL, hurtownia danych, framework zasilający, katalog danych i automatyzacja procesów na GCP;
-    projekty wprowadzające nowe technologie, m.in. DataHub i LDAP.
-  tech: [BigQuery, GKE, PostgreSQL, Python, DataHub, Kafka, Elasticsearch, Helm, Docker, GitLab CI/CD, Ansible, Apache Superset, Terraform, Flask, Nginx]
+    projekty wprowadzające do banku nowe technologie, m.in. korporacyjną platformę metadanych i integrację z LDAP.
   highlights:
     - title: "Katalog danych i data governance"
-      summary: "Współtworzenie korporacyjnego katalogu danych i platformy data governance DataHub integrującej 4 systemy wewnętrzne i ponad 10 000 obiektów."
+      summary: "Współtworzenie korporacyjnego katalogu danych i platformy data governance na open-source DataHub: jedno miejsce pokazujące, jakie dane istnieją, skąd pochodzą i kto jest ich właścicielem; ponad 10 000 obiektów z 4 systemów wewnętrznych."
       bullets:
-        - "Budowa data lineage między obiektami na podstawie procedur BigQuery i Oracle oraz workflowów Informatica."
-        - "Automatyzacja tworzenia Structured Properties, tagów, słowników biznesowych i domen."
-        - "Wdrożenia na GKE przy użyciu Helm Chartów i zabezpieczonych obrazów Docker; optymalizacja wydajności przez partycjonowanie topiców Kafka i sharding indeksów Elasticsearch."
+        - "Pipeline'y zasilania metadanych w Pythonie z 4 systemów źródłowych oraz data lineage na podstawie procedur BigQuery i Oracle i workflowów Informatica."
+        - "Automatyzacja tworzenia metadanych governance: właściwości niestandardowych, tagów, słowników biznesowych i domen danych."
+        - "Wdrożenie i utrzymanie wieloserwisowej platformy na GKE przy użyciu Helm Chartów i zabezpieczonych obrazów Docker; optymalizacja wydajności przez partycjonowanie topiców Kafka i sharding indeksów Elasticsearch."
         - "Naprawa błędów wyszukiwania przez Nginx jako sidecar proxy frontendu; strona dokumentacji we Flasku i workflow GitLab CI/CD konwertujący dokumentację Excel do HTML."
     - title: "Hurtownia danych i alokacja kosztów"
       summary: "Rozliczanie kosztów BigQuery dla wszystkich departamentów korzystających z platformy GCP BigQuery w banku."
@@ -37,7 +36,6 @@
   end: "05.2024"
   intro: >-
     Dostarczanie niestandardowych rozwiązań bilingowych dla klientów korporacyjnych na Oracle Database i Oracle APEX.
-  tech: [Oracle, PL/SQL, Oracle APEX]
   highlights:
     - title: "Rozwiązania bilingowe"
       summary: "Kompleksowa konfiguracja kont bilingowych klientów korporacyjnych."
@@ -52,7 +50,6 @@
   end: "06.2023"
   intro: >-
     Pierwsza rola w danych; szybko przejąłem zadania techniczne i automatyzacyjne zespołu.
-  tech: [SQL, PL/SQL, T-SQL, Oracle, SQL Server, Python, R]
   highlights:
     - title: "Dane i raportowanie ryzyka kredytowego"
       summary: "Przygotowanie danych i raportowanie dla nowych modeli ryzyka."

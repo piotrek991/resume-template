@@ -43,7 +43,7 @@ author:
   linkedin: "https://www.linkedin.com/in/piotr-szewczul-70891720b/"
 
 # Show the "open to work" badge
-open_to_work: true
+open_to_work: false
 
 # Used by jekyll-seo-tag for og:image / twitter card
 image: "/images/avatar.png"

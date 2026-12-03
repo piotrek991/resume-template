@@ -523,11 +523,11 @@ ul { padding: 0; list-style: none; }
 
 // Print / PDF ---------------------------------------------------------------------
 
-@page { size: A4; margin: 12mm 12mm; }
+@page { size: A4; margin: 10mm 12mm; }
 
 @media print {
   html { font-size: 10.5px; }
-  body { font-size: 1rem; line-height: 1.45; }
+  body { font-size: 1rem; line-height: 1.38; }
 
   * {
     -webkit-print-color-adjust: exact;
@@ -551,10 +551,10 @@ ul { padding: 0; list-style: none; }
   .social-icon { width: 24px; height: 24px; }
   .social-icon .icon { width: 13px; height: 13px; }
 
-  .full-width-line { margin: .8rem 0; }
+  .full-width-line { margin: .6rem 0; }
   .executive-summary-box { padding: 10px 14px; font-size: 1rem; }
 
-  .content-section { margin-bottom: 1rem; }
+  .content-section { margin-bottom: .8rem; }
   .section-header { margin-bottom: .6rem; }
   .section-header h2 { font-size: 1.25rem; }
 

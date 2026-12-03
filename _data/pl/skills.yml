@@ -2,7 +2,7 @@
 key: [Python, SQL, GCP / BigQuery, PostgreSQL, Docker / Kubernetes]
 
 # core: pełna lista technologii dla schema.org "knowsAbout" (tylko SEO, nie jest wyświetlana)
-core: [Python, Java, SQL, BigQuery, GCP, GKE, PostgreSQL, Oracle, DataHub, Apache Spark, Kafka, Elasticsearch, Kubernetes, Helm, Docker, Terraform, Ansible, GitLab CI/CD, Apache Superset, Flask, Nginx, AutomateNow, Linux]
+core: [Python, Java, SQL, BigQuery, GCP, GKE, PostgreSQL, Oracle, Data Pipelines, ETL, ELT, Data Warehousing, Data Modeling, Metadata Management, Data Lineage, Data Governance, Data Catalog, DataHub, Apache Spark, Kafka, Elasticsearch, Kubernetes, Helm, Docker, Terraform, Ansible, GitLab CI/CD, REST API, Apache Superset, Flask, Nginx, AutomateNow, Linux]
 
 # categories: szczegółowe umiejętności, każda kategoria rozwijana kliknięciem
 categories:
@@ -10,12 +10,12 @@ categories:
     items:
       - name: "GCP"
         detail: "Google Cloud Platform: struktury hurtowni i alokacja kosztów w BigQuery, Google Kubernetes Engine, Cloud Storage, IAM."
-      - name: "DataHub"
-        detail: "Katalog danych i data governance: metadane, lineage, słowniki biznesowe, domeny."
+      - name: "Zarządzanie metadanymi · Data lineage · Data governance"
+        detail: "Zasilanie metadanych z wielu systemów źródłowych, lineage budowany na podstawie procedur SQL i workflowów ETL, słowniki biznesowe, domeny, tagi; korporacyjny katalog danych na open-source DataHub."
       - name: "Apache Spark / Databricks"
         detail: "PySpark i DataFrame API na studiach podyplomowych i w projektach własnych."
       - name: "Kafka · Elasticsearch"
-        detail: "Partycjonowanie, sharding indeksów, tuning."
+        detail: "Utrzymanie jako część wieloserwisowej platformy: partycjonowanie topiców, sharding indeksów, tuning wydajności."
 
   - name: "Bazy danych i SQL"
     items:
@@ -23,8 +23,10 @@ categories:
         detail: "Złożone triggery, funkcje i procedury; optymalizacja wydajności."
       - name: "Dialekty SQL"
         detail: "PL/pgSQL, PL/SQL, T-SQL, GoogleSQL."
+      - name: "Pipeline'y danych · ETL/ELT · Przetwarzanie wsadowe"
+        detail: "Zautomatyzowane pipeline'y wsadowe w SQL i Pythonie: zasilanie, transformacje, harmonogramowanie, weryfikacja zależności, audyt i monitoring."
       - name: "Hurtownie danych · Modelowanie danych"
-        detail: "Pipeline'y danych ETL/ELT, struktury hurtowni i tabele wymiarów w BigQuery i PostgreSQL."
+        detail: "Struktury hurtowni, modele danych i tabele wymiarów w BigQuery i PostgreSQL."
 
   - name: "Programowanie"
     items:
@@ -38,7 +40,7 @@ categories:
   - name: "DevOps i infrastruktura"
     items:
       - name: "Docker · Kubernetes"
-        detail: "Hardening obrazów, Helm Charts, wdrożenia na GKE."
+        detail: "Wdrażanie i skalowanie wieloserwisowej platformy na GKE: Helm Charts, hardening obrazów, konfiguracja i diagnostyka."
       - name: "CI/CD"
         detail: "Workflowy GitLab CI/CD, playbooki Ansible."
       - name: "Terraform · Nginx"

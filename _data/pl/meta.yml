@@ -3,9 +3,9 @@ title: "Data Engineer"
 intro: >-
   Data Engineer z ponad 4-letnim doświadczeniem w danych bankowych. Buduję pipeline'y danych ETL/ELT
   i hurtownie danych na Google Cloud Platform: GCP, BigQuery, GKE, Python, PostgreSQL, Oracle i CI/CD.
-  W PKO Banku Polskim współtworzyłem katalog danych i platformę data governance DataHub obejmującą ponad
-  10 000 obiektów z 4 systemów, zaprojektowałem alokację kosztów BigQuery dla całego banku i przyspieszyłem
-  wsadowy framework zasilający nawet 10-krotnie.
+  W PKO Banku Polskim współtworzyłem korporacyjny katalog danych i platformę data governance z zasilaniem
+  metadanych i data lineage dla ponad 10 000 obiektów z 4 systemów oraz zaprojektowałem alokację kosztów
+  BigQuery dla całego banku.
 open_to_work: "Otwarty na nowe możliwości"
 
 labels:

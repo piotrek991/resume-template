@@ -9,8 +9,8 @@
 #   pdf_copy_dir: "C:/path/to/CV_folder"
 #
 # Usage:  bash scripts/build-private-cv.sh [--archive]
-#   Writes the current CV as pdfCvs/CV_<LANG>_<YEAR>.pdf (no version suffix) and copies it to pdf_copy_dir.
-#   --archive  first keeps the existing current PDFs as older versions, CV_<LANG>_<YEAR>_v<N>.pdf
+#   Writes the current CV as pdfCvs/Piotr_Szewczul_CV_Data_Engineer_<LANG>.pdf (no version suffix) and copies it to pdf_copy_dir.
+#   --archive  first keeps the existing current PDFs as older versions, <name>_v<N>.pdf
 #              (N = highest existing version + 1): in pdfCvs/archive/ and directly inside pdf_copy_dir.
 #              Without it, the current PDFs are overwritten.
 set -euo pipefail
@@ -18,7 +18,6 @@ set -euo pipefail
 cd "$(dirname "$0")/.."
 ARCHIVE=false
 [ "${1:-}" = "--archive" ] && ARCHIVE=true
-YEAR="$(date +%Y)"
 OUT_DIR="pdfCvs"
 ARCHIVE_DIR="$OUT_DIR/archive"
 COPY_DIR="$(sed -n 's/^pdf_copy_dir:[[:space:]]*"\{0,1\}\([^"]*\)"\{0,1\}[[:space:]]*$/\1/p' _config.private.yml 2>/dev/null || true)"
@@ -66,7 +65,7 @@ PROFILE_DIR="$BUILD_DIR/browser-profile"
 rm -rf "$PROFILE_DIR"
 for pair in "EN:/" "PL:/pl/"; do
   lang="${pair%%:*}"; path="${pair#*:}"
-  name="CV_${lang}_${YEAR}.pdf"
+  name="Piotr_Szewczul_CV_Data_Engineer_${lang}.pdf"
   out="$OUT_DIR/$name"
   "$BROWSER" --headless=new --disable-gpu --no-pdf-header-footer --virtual-time-budget=5000     --user-data-dir="$PWD/$PROFILE_DIR"     --print-to-pdf="$PWD/$BUILD_DIR/tmp.pdf" "http://localhost:$PORT/resume-template$path?print" 2>/dev/null
   # Render to a temp file first: the browser fails silently if $out is open (locked) in a PDF viewer.

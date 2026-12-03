@@ -1,5 +1,5 @@
 # Work experience: newest first.
-# Fields: company, position, start, end, intro, tech (list), highlights (title, summary, bullets)
+# Fields: company, position, start, end, intro, highlights (title, summary, bullets)
 # Order highlights strongest-first; recruiters often read only the first one or two.
 - company: "PKO Bank Polski S.A."
   position: "ETL Developer | Data Engineer"
@@ -7,15 +7,14 @@
   end: "Present"
   intro: >-
     ETL data pipelines, data warehouse, data-loading framework, data catalog and internal automation on GCP.
-    Regularly assigned to projects introducing new technologies such as DataHub and LDAP integration.
-  tech: [BigQuery, GKE, PostgreSQL, Python, DataHub, Kafka, Elasticsearch, Helm, Docker, GitLab CI/CD, Ansible, Apache Superset, Terraform, Flask, Nginx]
+    Regularly assigned to projects introducing new technologies to the bank, such as an enterprise metadata platform and LDAP integration.
   highlights:
     - title: "Data Catalog & Governance Platform"
-      summary: "Co-built an enterprise DataHub data catalog and data governance platform integrating 4 internal systems and 10,000+ objects."
+      summary: "Co-built the bank's enterprise data catalog and data governance platform on open-source DataHub: one place showing what data exists, where it comes from and who owns it, covering 10,000+ objects from 4 internal systems."
       bullets:
-        - "Built data lineage between objects based on BigQuery and Oracle procedures and Informatica workflows."
-        - "Automated creation of Structured Properties, Tags, Business Glossaries and Domains."
-        - "Deployed to GKE with Helm charts and hardened Docker images; tuned performance via Kafka topic partitioning and Elasticsearch index sharding."
+        - "Built metadata ingestion pipelines in Python from 4 source systems and data lineage derived from BigQuery and Oracle procedures and Informatica workflows."
+        - "Automated creation of governance metadata: custom properties, tags, business glossaries and data domains."
+        - "Deployed and operated the multi-service platform on GKE with Helm charts and hardened Docker images; tuned performance via Kafka topic partitioning and Elasticsearch index sharding."
         - "Fixed frontend search bugs with an Nginx sidecar proxy; built a Flask documentation site and a GitLab CI/CD workflow converting Excel documentation to HTML."
     - title: "Data Warehousing & Cost Allocation"
       summary: "Bank-wide BigQuery chargeback for every department using the GCP BigQuery platform."
@@ -37,7 +36,6 @@
   end: "05.2024"
   intro: >-
     Delivered custom billing solutions for enterprise clients on Oracle Database and Oracle APEX.
-  tech: [Oracle, PL/SQL, Oracle APEX]
   highlights:
     - title: "Billing Solutions"
       summary: "End-to-end billing account setup for enterprise clients."
@@ -52,7 +50,6 @@
   end: "06.2023"
   intro: >-
     First data role; quickly took over technical and automation tasks for the team.
-  tech: [SQL, PL/SQL, T-SQL, Oracle, SQL Server, Python, R]
   highlights:
     - title: "Credit Risk Data & Reporting"
       summary: "Data preparation and reporting for new credit risk models."
