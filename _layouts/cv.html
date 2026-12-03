@@ -112,6 +112,7 @@
     <li><strong>{{ e.school }}, {{ e.degree }}, {{ e.years }}:</strong> {{ e.bullets | join: " " }}</li>
     {% endfor %}
     {% if d.skills.languages %}<li><strong>{{ L.languages }}:</strong> {{ d.skills.languages | join: " | " }}</li>{% endif %}
+    {% if d.interests %}<li><strong>{{ L.interests }}:</strong> {{ d.interests | join: ", " }}</li>{% endif %}
   </ul>
 
   <p class="consent">{{ d.meta.consent }}</p>

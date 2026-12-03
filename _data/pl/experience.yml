@@ -2,7 +2,7 @@
 # Pola: company, position, start, end, intro, points (label, text)
 # Najmocniejsze punkty na początku: rekruter często czyta tylko pierwszy lub dwa.
 - company: "PKO Bank Polski S.A."
-  position: "ETL Developer | Data Engineer"
+  position: "Data Engineer | ETL Developer"
   start: "06.2024"
   end: "Obecnie"
   intro: >-
@@ -14,7 +14,7 @@
     - label: "Katalog danych i data governance"
       text: "Współtworzenie bankowego katalogu danych i platformy data governance na open-source DataHub, obejmującej ponad 10 000 obiektów z 4 systemów wewnętrznych. Zasilanie metadanych w Pythonie, data lineage na podstawie procedur BigQuery i Oracle oraz workflowów Informatica, automatyczne tworzenie właściwości niestandardowych, tagów, słowników biznesowych i domen danych."
     - label: "Utrzymanie platformy na Kubernetes"
-      text: "Wdrożenie i utrzymanie wieloserwisowej platformy na GKE przy użyciu Helm Chartów i zabezpieczonych obrazów Docker, tuning partycjonowania topiców Kafka i shardingu indeksów Elasticsearch oraz naprawa błędów wyszukiwania przez Nginx jako sidecar proxy."
+      text: "Wdrożenie i utrzymanie wieloserwisowej platformy na GKE przy użyciu zabezpieczonych obrazów Docker, tuning partycjonowania topiców Kafka i shardingu indeksów Elasticsearch oraz naprawa błędów wyszukiwania przez Nginx jako sidecar proxy."
     - label: "Hurtownia danych i alokacja kosztów"
       text: "Zautomatyzowany pipeline alokujący koszty storage i compute BigQuery na departamenty korzystające z platformy, łączący członkostwo w grupach LDAP i IAM z metadanymi BigQuery. Dashboard w Apache Superset, w którym jednostki biznesowe sprawdzają swoje wydatki chmurowe, aktualizacja platformy Superset przez Ansible oraz utrzymanie struktur hurtowni i modeli danych w BigQuery."
     - label: "Wsadowy framework ETL"
@@ -23,7 +23,7 @@
       text: "Automatyczne wdrażanie dashboardów Superset przez REST API, parser synchronizujący deklaracje GCP z Terraform do PostgreSQL, alerty o wygasaniu kluczy kont serwisowych, eksport grup z LDAP do mapowania grup GCP IAM oraz strona dokumentacji we Flasku publikowana przez GitLab CI/CD."
 
 - company: "DXC Technology"
-  position: "Database Developer"
+  position: "Oracle PL/SQL Developer"
   start: "07.2023"
   end: "05.2024"
   intro: >-

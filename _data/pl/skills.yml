@@ -2,7 +2,7 @@
 key: [Python, SQL, GCP / BigQuery, PostgreSQL, Docker / Kubernetes]
 
 # core: pełna lista technologii dla schema.org "knowsAbout" (tylko SEO, nie jest wyświetlana)
-core: [Python, Java, SQL, BigQuery, GCP, GKE, PostgreSQL, Oracle, Data Pipelines, ETL, ELT, Data Warehousing, Data Modeling, Metadata Management, Data Lineage, Data Governance, Data Catalog, DataHub, Data Migration, Informatica PowerCenter, LLM, Apache Spark, Kafka, Elasticsearch, Kubernetes, Helm, Docker, Terraform, Ansible, GitLab CI/CD, REST API, Apache Superset, Flask, Nginx, AutomateNow, Linux]
+core: [Python, Java, SQL, BigQuery, GCP, GKE, PostgreSQL, Oracle, Data Pipelines, ETL, ELT, Data Warehousing, Data Modeling, Metadata Management, Data Lineage, Data Governance, Data Catalog, DataHub, Data Migration, Informatica PowerCenter, LLM, Apache Spark, Kafka, Elasticsearch, Kubernetes, Docker, Terraform, Ansible, GitLab CI/CD, REST API, Apache Superset, Flask, Nginx, AutomateNow, Linux]
 
 # categories: szczegółowe umiejętności, każda kategoria rozwijana kliknięciem
 categories:
@@ -40,7 +40,7 @@ categories:
   - name: "DevOps i infrastruktura"
     items:
       - name: "Docker · Kubernetes"
-        detail: "Wdrażanie i skalowanie wieloserwisowej platformy na GKE: Helm Charts, hardening obrazów, konfiguracja i diagnostyka."
+        detail: "Wdrażanie i skalowanie wieloserwisowej platformy na GKE: hardening obrazów, konfiguracja i diagnostyka."
       - name: "CI/CD"
         detail: "Workflowy GitLab CI/CD, playbooki Ansible."
       - name: "Terraform · Nginx"
@@ -68,4 +68,4 @@ cv_list:
   - name: "Programowanie"
     items: "Python z Polars, Pandas, PySpark, Flask i asyncio, SQL, Bash, Java, R"
   - name: "DevOps i BI"
-    items: "Docker, Kubernetes, Helm, Terraform, GitLab CI/CD, Ansible, Nginx, AutomateNow, Linux, Apache Superset, Oracle APEX"
+    items: "Docker, Kubernetes, Terraform, GitLab CI/CD, Ansible, Nginx, AutomateNow, Linux, Apache Superset, Oracle APEX"
