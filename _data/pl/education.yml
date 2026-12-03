@@ -1,9 +1,9 @@
 # Wykształcenie: od najnowszego
-- degree: "Studia podyplomowe – Inżynieria Danych"
+- degree: "Studia podyplomowe z inżynierii danych"
   school: "Politechnika Białostocka"
   years: "2023 – 2024"
   bullets:
-    - "Python i R w ML, Deep Learning i NLP; Big Data: Hadoop i Spark, hurtownie danych, Docker i Kubernetes."
+    - "Python i R w ML, Deep Learning i NLP, Big Data z Hadoop i Spark, hurtownie danych, Docker i Kubernetes."
 
 - degree: "Inżynier, Elektronika i Telekomunikacja, studia I stopnia"
   school: "Politechnika Białostocka"

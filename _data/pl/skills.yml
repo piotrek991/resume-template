@@ -2,7 +2,7 @@
 key: [Python, SQL, GCP / BigQuery, PostgreSQL, Docker / Kubernetes]
 
 # core: pełna lista technologii dla schema.org "knowsAbout" (tylko SEO, nie jest wyświetlana)
-core: [Python, Java, SQL, BigQuery, GCP, GKE, PostgreSQL, Oracle, Data Pipelines, ETL, ELT, Data Warehousing, Data Modeling, Metadata Management, Data Lineage, Data Governance, Data Catalog, DataHub, Apache Spark, Kafka, Elasticsearch, Kubernetes, Helm, Docker, Terraform, Ansible, GitLab CI/CD, REST API, Apache Superset, Flask, Nginx, AutomateNow, Linux]
+core: [Python, Java, SQL, BigQuery, GCP, GKE, PostgreSQL, Oracle, Data Pipelines, ETL, ELT, Data Warehousing, Data Modeling, Metadata Management, Data Lineage, Data Governance, Data Catalog, DataHub, Data Migration, Informatica PowerCenter, LLM, Apache Spark, Kafka, Elasticsearch, Kubernetes, Helm, Docker, Terraform, Ansible, GitLab CI/CD, REST API, Apache Superset, Flask, Nginx, AutomateNow, Linux]
 
 # categories: szczegółowe umiejętności, każda kategoria rozwijana kliknięciem
 categories:
@@ -11,16 +11,16 @@ categories:
       - name: "GCP"
         detail: "Google Cloud Platform: struktury hurtowni i alokacja kosztów w BigQuery, Google Kubernetes Engine, Cloud Storage, IAM."
       - name: "Zarządzanie metadanymi · Data lineage · Data governance"
-        detail: "Zasilanie metadanych z wielu systemów źródłowych, lineage budowany na podstawie procedur SQL i workflowów ETL, słowniki biznesowe, domeny, tagi; korporacyjny katalog danych na open-source DataHub."
+        detail: "Zasilanie metadanych z wielu systemów źródłowych, lineage budowany na podstawie procedur SQL i workflowów ETL, słowniki biznesowe, domeny i tagi. Budowa bankowego katalogu danych na open-source DataHub."
       - name: "Apache Spark / Databricks"
         detail: "PySpark i DataFrame API na studiach podyplomowych i w projektach własnych."
       - name: "Kafka · Elasticsearch"
-        detail: "Utrzymanie jako część wieloserwisowej platformy: partycjonowanie topiców, sharding indeksów, tuning wydajności."
+        detail: "Partycjonowanie topiców, sharding indeksów i tuning wydajności we wdrożeniu produkcyjnym na GKE."
 
   - name: "Bazy danych i SQL"
     items:
       - name: "PostgreSQL · Oracle · SQL Server"
-        detail: "Złożone triggery, funkcje i procedury; optymalizacja wydajności."
+        detail: "Złożone triggery, funkcje i procedury, optymalizacja wydajności."
       - name: "Dialekty SQL"
         detail: "PL/pgSQL, PL/SQL, T-SQL, GoogleSQL."
       - name: "Pipeline'y danych · ETL/ELT · Przetwarzanie wsadowe"
@@ -44,7 +44,7 @@ categories:
       - name: "CI/CD"
         detail: "Workflowy GitLab CI/CD, playbooki Ansible."
       - name: "Terraform · Nginx"
-        detail: "Deklaracje zasobów; reverse / sidecar proxy."
+        detail: "Deklaracje zasobów w Terraform, Nginx jako reverse i sidecar proxy."
       - name: "AutomateNow"
         detail: "Orkiestracja wsadowa workflowów codziennego przetwarzania danych."
 
@@ -55,4 +55,17 @@ categories:
       - name: "Oracle APEX"
         detail: "Dashboardy raportowe."
 
-languages: [Angielski – B2/C1, Polski – ojczysty]
+languages: [Angielski B2/C1, Polski ojczysty]
+
+# cv_list: płaskie listy umiejętności dla układu PDF (_layouts/cv.html)
+cv_list:
+  - name: "Data engineering"
+    items: "Pipeline'y danych ETL/ELT, przetwarzanie wsadowe, hurtownie danych, modelowanie wymiarowe, migracja z on-premise do chmury, zarządzanie metadanymi, data lineage, data governance"
+  - name: "Chmura i platformy danych"
+    items: "GCP, BigQuery, GKE, Cloud Storage, IAM, DataHub, Informatica PowerCenter, Apache Spark, Databricks, Kafka, Elasticsearch"
+  - name: "Bazy danych i SQL"
+    items: "PostgreSQL, Oracle, SQL Server, BigQuery, PL/pgSQL, PL/SQL, T-SQL, GoogleSQL"
+  - name: "Programowanie"
+    items: "Python z Polars, Pandas, PySpark, Flask i asyncio, SQL, Bash, Java, R"
+  - name: "DevOps i BI"
+    items: "Docker, Kubernetes, Helm, Terraform, GitLab CI/CD, Ansible, Nginx, AutomateNow, Linux, Apache Superset, Oracle APEX"

@@ -1,0 +1,119 @@
+{%- comment -%}
+  Plain single-column CV for PDF export (ATS-friendly): no photo, no columns, no positioned elements,
+  so every parser reads the text top to bottom. Rendered at /cv/ and /pl/cv/; the PDF scripts print these pages.
+{%- endcomment -%}
+{%- assign lang = page.lang | default: site.lang | default: "en" -%}
+{%- assign d = site.data[lang] -%}
+{%- assign L = d.meta.labels -%}
+{%- assign C = d.meta.cv -%}
+<!DOCTYPE html>
+<html lang="{{ lang }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>{{ site.author.name }} | CV</title>
+  <style>
+    @page {
+      size: A4;
+      margin: 13mm 15mm 15mm;
+      @bottom-left  { content: "{{ site.author.name }} | {{ C.doc }}"; font: 8pt Arial, Helvetica, sans-serif; color: #6b7280; }
+      @bottom-right { content: "{{ C.page }} " counter(page) " {{ C.of }} " counter(pages); font: 8pt Arial, Helvetica, sans-serif; color: #6b7280; }
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    body { font: 10pt/1.42 Arial, Helvetica, sans-serif; color: #1f2937; }
+    @media screen { body { max-width: 210mm; margin: 0 auto; padding: 15mm; } }
+    a { color: inherit; text-decoration: none; }
+
+    h1 { font-size: 23pt; font-weight: 700; line-height: 1.1; text-transform: uppercase; color: #111827; }
+    .title { margin-top: 4pt; font-size: 12pt; font-weight: 700; color: #1d4ed8; }
+    .contact { margin-top: 4pt; font-size: 8.6pt; color: #374151; white-space: nowrap; }
+    .contact .link { color: #1d4ed8; }
+    .rule { margin: 6pt 0 5pt; border: 0; border-top: 2pt solid #111827; }
+    .summary { font-size: 10pt; }
+
+    h2 {
+      margin: 10pt 0 5pt; padding-bottom: 2pt;
+      font-size: 11pt; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: #111827;
+      border-bottom: 1pt solid #cbd5e1;
+      break-after: avoid;
+    }
+    ul { padding-left: 14pt; }
+    li { margin-top: 3pt; }
+    li::marker { color: #374151; }
+    strong { color: #111827; }
+
+    .job + .job { margin-top: 8pt; }
+    .job-head { display: flex; justify-content: space-between; align-items: baseline; gap: 12pt; break-after: avoid; }
+    .job-head h3 { font-size: 10.5pt; font-weight: 700; color: #111827; }
+    .company { color: #1d4ed8; }
+    .dates { flex: none; font-size: 9.5pt; font-weight: 700; color: #4b5563; }
+    .intro { margin-top: 1pt; font-style: italic; color: #4b5563; }
+    li, .job-head { break-inside: avoid; }
+
+    .stack { color: #4b5563; font-style: italic; }
+    .consent { margin-top: 12pt; padding-top: 4pt; border-top: 1pt solid #e5e7eb; font-size: 7.5pt; line-height: 1.35; color: #6b7280; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>{{ site.author.name }}</h1>
+    <p class="title">{{ d.meta.title }} | {{ d.skills.key | join: ", " }}</p>
+    <p class="contact">
+      <a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a>
+      {%- if site.author.phone %} | <a href="tel:{{ site.author.phone | remove: ' ' }}">{{ site.author.phone }}</a>{% endif %}
+      | <a class="link" href="{{ site.author.linkedin }}">LinkedIn</a>
+      | <a class="link" href="{{ site.author.github }}">GitHub</a>
+    </p>
+  </header>
+  <hr class="rule">
+  <p class="summary">{{ d.meta.intro }}</p>
+
+  <h2>{{ L.experience }}</h2>
+  {% for job in d.experience %}
+  <div class="job">
+    <div class="job-head">
+      <h3><span class="company">{{ job.company }}</span> · {{ job.position }}</h3>
+      <span class="dates">{{ job.start }} – {{ job.end }}</span>
+    </div>
+    {% if job.intro %}<p class="intro">{{ job.intro }}</p>{% endif %}
+    <ul>
+      {% for p in job.points %}<li><strong>{{ p.label }}:</strong> {{ p.text }}</li>{% endfor %}
+    </ul>
+  </div>
+  {% endfor %}
+
+  <h2>{{ C.certificates }}</h2>
+  <ul>
+    {% assign cert_groups = d.certificates | group_by: "issuer" %}
+    {% for g in cert_groups %}
+    <li><strong>{{ g.name }}:</strong>
+      {% for c in g.items %}<a href="{{ c.url }}">{{ c.name }}{% if c.code %} {{ c.code }}{% endif %}</a>{% unless forloop.last %} | {% endunless %}{% endfor %}</li>
+    {% endfor %}
+  </ul>
+
+  <h2>{{ C.skills }}</h2>
+  <ul>
+    {% for s in d.skills.cv_list %}<li><strong>{{ s.name }}:</strong> {{ s.items }}</li>{% endfor %}
+  </ul>
+
+  <h2>{{ L.projects }}</h2>
+  <ul>
+    {% for p in d.projects %}
+    <li><strong>{% if p.url %}<a href="{{ p.url }}">{{ p.name }}</a>{% else %}{{ p.name }}{% endif %}:</strong>
+      {{ p.description }} {{ p.bullets | join: " " }} <span class="stack">{{ L.stack }}: {{ p.tech | join: ", " }}.</span></li>
+    {% endfor %}
+  </ul>
+
+  <h2>{{ C.education }}</h2>
+  <ul>
+    {% for e in d.education %}
+    <li><strong>{{ e.school }}, {{ e.degree }}, {{ e.years }}:</strong> {{ e.bullets | join: " " }}</li>
+    {% endfor %}
+    {% if d.skills.languages %}<li><strong>{{ L.languages }}:</strong> {{ d.skills.languages | join: " | " }}</li>{% endif %}
+  </ul>
+
+  <p class="consent">{{ d.meta.consent }}</p>
+</body>
+</html>

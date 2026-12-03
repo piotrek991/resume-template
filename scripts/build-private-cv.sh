@@ -63,7 +63,7 @@ mkdir -p "$OUT_DIR"
 # Fresh browser profile each run, so a cached main.css from an earlier run is never used.
 PROFILE_DIR="$BUILD_DIR/browser-profile"
 rm -rf "$PROFILE_DIR"
-for pair in "EN:/" "PL:/pl/"; do
+for pair in "EN:/cv/" "PL:/pl/cv/"; do
   lang="${pair%%:*}"; path="${pair#*:}"
   name="Piotr_Szewczul_CV_Data_Engineer_${lang}.pdf"
   out="$OUT_DIR/$name"
@@ -78,7 +78,11 @@ for pair in "EN:/" "PL:/pl/"; do
   echo "wrote $out"
   if [ -n "$COPY_DIR" ]; then
     mkdir -p "$COPY_DIR"
-    cp -f "$out" "$COPY_DIR/$name" || { echo "Cannot copy to $COPY_DIR/$name - close it in your PDF viewer and re-run"; exit 1; }
-    echo "copied to $COPY_DIR/$name"
+    # A locked copy (open in a PDF viewer) only warns, so the other language still builds.
+    if cp -f "$out" "$COPY_DIR/$name" 2>/dev/null; then
+      echo "copied to $COPY_DIR/$name"
+    else
+      echo "WARNING: cannot copy to $COPY_DIR/$name - close it in your PDF viewer and re-run"
+    fi
   fi
 done

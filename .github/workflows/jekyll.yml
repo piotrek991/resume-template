@@ -54,7 +54,7 @@ jobs:
           python3 -m http.server 8080 --directory /tmp/srv >/dev/null 2>&1 &
           sleep 2
           root="http://localhost:8080$BASE"
-          for pair in "en:/" "pl:/pl/"; do
+          for pair in "en:/cv/" "pl:/pl/cv/"; do
             lang="${pair%%:*}"; path="${pair#*:}"
             "$CHROME" --headless=new --no-sandbox --disable-gpu --no-pdf-header-footer \
               --virtual-time-budget=5000 \

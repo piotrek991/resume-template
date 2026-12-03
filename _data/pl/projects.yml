@@ -12,5 +12,5 @@
   description: "Event-driven śledzenie zmian cen i dostępności w ofertach e-commerce."
   bullets:
     - "Asynchroniczny scraper, upsert produktów z atrybutami JSONB do PostgreSQL."
-    - "Lista obserwowanych atrybutów w PostgreSQL; zmiany publikowane do Kafki."
+    - "Lista obserwowanych atrybutów w PostgreSQL, a wykryte zmiany trafiają do Kafki."
     - "Consumer Kafki wysyłający alerty e-mail."

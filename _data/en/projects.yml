@@ -12,5 +12,5 @@
   description: "Event-driven tracker of price and availability changes in e-commerce offers."
   bullets:
     - "Async scraper upserting products with JSONB attributes into PostgreSQL."
-    - "Watch list in PostgreSQL; detected changes published to Kafka."
+    - "Watch list in PostgreSQL, with detected changes published to Kafka."
     - "Kafka consumer sending e-mail alerts."

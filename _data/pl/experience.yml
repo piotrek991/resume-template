@@ -1,59 +1,47 @@
 # Doświadczenie zawodowe: od najnowszego.
-# Pola: company, position, start, end, intro, highlights (title, summary, bullets)
-# Najmocniejsze obszary na początku: rekruter często czyta tylko pierwszy lub dwa.
+# Pola: company, position, start, end, intro, points (label, text)
+# Najmocniejsze punkty na początku: rekruter często czyta tylko pierwszy lub dwa.
 - company: "PKO Bank Polski S.A."
   position: "ETL Developer | Data Engineer"
   start: "06.2024"
   end: "Obecnie"
   intro: >-
-    Pipeline'y danych ETL, hurtownia danych, framework zasilający, katalog danych i automatyzacja procesów na GCP;
-    projekty wprowadzające do banku nowe technologie, m.in. korporacyjną platformę metadanych i integrację z LDAP.
-  highlights:
-    - title: "Katalog danych i data governance"
-      summary: "Współtworzenie korporacyjnego katalogu danych i platformy data governance na open-source DataHub: jedno miejsce pokazujące, jakie dane istnieją, skąd pochodzą i kto jest ich właścicielem; ponad 10 000 obiektów z 4 systemów wewnętrznych."
-      bullets:
-        - "Pipeline'y zasilania metadanych w Pythonie z 4 systemów źródłowych oraz data lineage na podstawie procedur BigQuery i Oracle i workflowów Informatica."
-        - "Automatyzacja tworzenia metadanych governance: właściwości niestandardowych, tagów, słowników biznesowych i domen danych."
-        - "Wdrożenie i utrzymanie wieloserwisowej platformy na GKE przy użyciu Helm Chartów i zabezpieczonych obrazów Docker; optymalizacja wydajności przez partycjonowanie topiców Kafka i sharding indeksów Elasticsearch."
-        - "Naprawa błędów wyszukiwania przez Nginx jako sidecar proxy frontendu; strona dokumentacji we Flasku i workflow GitLab CI/CD konwertujący dokumentację Excel do HTML."
-    - title: "Hurtownia danych i alokacja kosztów"
-      summary: "Rozliczanie kosztów BigQuery dla wszystkich departamentów korzystających z platformy GCP BigQuery w banku."
-      bullets:
-        - "Zautomatyzowany pipeline danych alokujący koszty storage i compute BigQuery na departamenty, łączący członkostwo w grupach LDAP i IAM z metadanymi BigQuery."
-        - "Dashboard w Apache Superset dający jednostkom biznesowym wgląd w wydatki chmurowe; przeprowadzenie aktualizacji platformy Superset z wdrożeniami przez Ansible."
-        - "Utrzymanie struktur hurtowni danych i modeli danych w BigQuery oraz zasilanie metadanych dla wewnętrznego frameworka automatyzującego przetwarzanie plików."
-    - title: "Framework zasilający i automatyzacja"
-      summary: "Wsadowy framework ETL w PostgreSQL i narzędzia w Pythonie dla wewnętrznych workflowów."
-      bullets:
-        - "Refaktoryzacja i optymalizacja kluczowych procedur i funkcji przyspieszyły wybrane kroki przetwarzania nawet 10x."
-        - "Audyt zmian na tabelach wymiarów oraz triggery po załadowaniu danych, planujące kolejne uruchomienia i weryfikujące zależności procesów."
-        - "Monitoring wygasania kluczy kont serwisowych z alertami e-mail oraz eksport grup z LDAP do mapowania grup GCP IAM."
-        - "Automatyczne wdrażanie wykresów i dashboardów Superset przez REST API; parser deklaracji obiektów GCP z Terraform do PostgreSQL."
+    Przejście do data engineeringu w chmurze GCP. Regularnie przydzielany do projektów wprowadzających do banku
+    nowe technologie, m.in. korporacyjną platformę metadanych i integrację z LDAP.
+  points:
+    - label: "Migracja z on-premise do GCP"
+      text: "Kluczowa rola w migracji zasileń Informatica PowerCenter z on-premise'owej hurtowni Oracle do BigQuery. Budowa konwertera w Pythonie, który tłumaczy mappingi Informatica z XML na widoki i procedury składowane BigQuery zgodne z typami tabel docelowych Oracle oraz generuje DDL tabel, metadane frameworka i data lineage. Projekt kompaktowego formatu mappingów do konwersji złożonych mappingów z pomocą LLM."
+    - label: "Katalog danych i data governance"
+      text: "Współtworzenie bankowego katalogu danych i platformy data governance na open-source DataHub, obejmującej ponad 10 000 obiektów z 4 systemów wewnętrznych. Zasilanie metadanych w Pythonie, data lineage na podstawie procedur BigQuery i Oracle oraz workflowów Informatica, automatyczne tworzenie właściwości niestandardowych, tagów, słowników biznesowych i domen danych."
+    - label: "Utrzymanie platformy na Kubernetes"
+      text: "Wdrożenie i utrzymanie wieloserwisowej platformy na GKE przy użyciu Helm Chartów i zabezpieczonych obrazów Docker, tuning partycjonowania topiców Kafka i shardingu indeksów Elasticsearch oraz naprawa błędów wyszukiwania przez Nginx jako sidecar proxy."
+    - label: "Hurtownia danych i alokacja kosztów"
+      text: "Zautomatyzowany pipeline alokujący koszty storage i compute BigQuery na departamenty korzystające z platformy, łączący członkostwo w grupach LDAP i IAM z metadanymi BigQuery. Dashboard w Apache Superset, w którym jednostki biznesowe sprawdzają swoje wydatki chmurowe, aktualizacja platformy Superset przez Ansible oraz utrzymanie struktur hurtowni i modeli danych w BigQuery."
+    - label: "Wsadowy framework ETL"
+      text: "Refaktoryzacja i optymalizacja kluczowych procedur i funkcji PostgreSQL frameworka zasilającego przyspieszyły wybrane kroki przetwarzania nawet 10x. Audyt zmian na tabelach wymiarów oraz triggery po załadowaniu danych, które planują kolejne uruchomienia i weryfikują zależności procesów."
+    - label: "Automatyzacja i narzędzia"
+      text: "Automatyczne wdrażanie dashboardów Superset przez REST API, parser synchronizujący deklaracje GCP z Terraform do PostgreSQL, alerty o wygasaniu kluczy kont serwisowych, eksport grup z LDAP do mapowania grup GCP IAM oraz strona dokumentacji we Flasku publikowana przez GitLab CI/CD."
 
 - company: "DXC Technology"
   position: "Database Developer"
   start: "07.2023"
   end: "05.2024"
   intro: >-
-    Dostarczanie niestandardowych rozwiązań bilingowych dla klientów korporacyjnych na Oracle Database i Oracle APEX.
-  highlights:
-    - title: "Rozwiązania bilingowe"
-      summary: "Kompleksowa konfiguracja kont bilingowych klientów korporacyjnych."
-      bullets:
-        - "Konfiguracja kont bilingowych: funkcje, procedury i widoki Oracle dla nowych kont."
-        - "Interfejsy do zarządzania bilingiem, złożone zapytania analityczne i dashboardy raportowe w Oracle APEX."
-        - "Refaktoryzacja kodu wewnętrznego frameworka w celu przyspieszenia przetwarzania."
+    Przejście z analityki do developmentu baz danych: rozwiązania bilingowe dla klientów korporacyjnych.
+  points:
+    - label: "Rozwiązania bilingowe"
+      text: "Konfiguracja kont bilingowych nowych klientów korporacyjnych przy użyciu funkcji, procedur i widoków Oracle oraz interfejsy do zarządzania bilingiem i dashboardy raportowe w Oracle APEX."
+    - label: "Optymalizacja kodu"
+      text: "Refaktoryzacja kodu PL/SQL wewnętrznego frameworka bilingowego w celu przyspieszenia przetwarzania oraz złożone zapytania analityczne."
 
 - company: "BOŚ Bank"
   position: "Analityk Danych | Analityk Ryzyka Kredytowego"
   start: "09.2022"
   end: "06.2023"
   intro: >-
-    Pierwsza rola w danych; szybko przejąłem zadania techniczne i automatyzacyjne zespołu.
-  highlights:
-    - title: "Dane i raportowanie ryzyka kredytowego"
-      summary: "Przygotowanie danych i raportowanie dla nowych modeli ryzyka."
-      bullets:
-        - "Przygotowanie dużych zbiorów danych do nowych modeli ryzyka kredytowego i automatyzacja raportów cyklicznych."
-        - "Raporty analityczne w SQL, PL/SQL i T-SQL na Oracle i SQL Server."
-        - "Analizy i dokumentacja modeli w Pythonie i R."
+    Moja pierwsza praca w danych, w której szybko stałem się członkiem zespołu, na którym kierownik mógł polegać.
+  points:
+    - label: "Dane ryzyka kredytowego"
+      text: "Przygotowanie dużych zbiorów danych do nowych modeli ryzyka kredytowego i automatyzacja raportów cyklicznych."
+    - label: "Raportowanie i analiza"
+      text: "Raporty analityczne w SQL, PL/SQL i T-SQL na Oracle i SQL Server oraz analizy i dokumentacja modeli w Pythonie i R."

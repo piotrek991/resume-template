@@ -1,59 +1,47 @@
 # Work experience: newest first.
-# Fields: company, position, start, end, intro, highlights (title, summary, bullets)
-# Order highlights strongest-first; recruiters often read only the first one or two.
+# Fields: company, position, start, end, intro, points (label, text)
+# Order points strongest-first; recruiters often read only the first one or two.
 - company: "PKO Bank Polski S.A."
   position: "ETL Developer | Data Engineer"
   start: "06.2024"
   end: "Present"
   intro: >-
-    ETL data pipelines, data warehouse, data-loading framework, data catalog and internal automation on GCP.
-    Regularly assigned to projects introducing new technologies to the bank, such as an enterprise metadata platform and LDAP integration.
-  highlights:
-    - title: "Data Catalog & Governance Platform"
-      summary: "Co-built the bank's enterprise data catalog and data governance platform on open-source DataHub: one place showing what data exists, where it comes from and who owns it, covering 10,000+ objects from 4 internal systems."
-      bullets:
-        - "Built metadata ingestion pipelines in Python from 4 source systems and data lineage derived from BigQuery and Oracle procedures and Informatica workflows."
-        - "Automated creation of governance metadata: custom properties, tags, business glossaries and data domains."
-        - "Deployed and operated the multi-service platform on GKE with Helm charts and hardened Docker images; tuned performance via Kafka topic partitioning and Elasticsearch index sharding."
-        - "Fixed frontend search bugs with an Nginx sidecar proxy; built a Flask documentation site and a GitLab CI/CD workflow converting Excel documentation to HTML."
-    - title: "Data Warehousing & Cost Allocation"
-      summary: "Bank-wide BigQuery chargeback for every department using the GCP BigQuery platform."
-      bullets:
-        - "Designed an automated data pipeline allocating BigQuery storage and compute costs to departments, combining LDAP and IAM group membership with BigQuery metadata."
-        - "Built an Apache Superset dashboard giving business units visibility of their cloud spend; led the Superset platform upgrade with Ansible-based deployments."
-        - "Maintained data warehouse structures and data models in BigQuery and built metadata ingestion for an internal framework automating data file processing."
-    - title: "Data Loading Framework & Automation"
-      summary: "Batch ETL framework in PostgreSQL and Python tooling for internal workflows."
-      bullets:
-        - "Refactored and optimized core procedures and functions, making selected processing steps up to 10x faster."
-        - "Added an audit trail on dimension tables and post-load triggers that schedule next runs and verify process dependencies."
-        - "Built Service Account key-expiry monitoring with e-mail alerts and an LDAP export for GCP IAM group mapping."
-        - "Automated Superset chart and dashboard deployment via REST API; built a parser syncing GCP Terraform declarations into PostgreSQL."
+    Moved into cloud data engineering on GCP. Regularly assigned to projects introducing new technologies
+    to the bank, such as an enterprise metadata platform and LDAP integration.
+  points:
+    - label: "On-premise to GCP Migration"
+      text: "Key role in migrating Informatica PowerCenter loads from the on-premise Oracle warehouse to BigQuery. Built a Python converter that turns Informatica mapping XML into BigQuery views and stored procedures matching the Oracle target types, and generates table DDL, framework metadata and data lineage. Designed a compact mapping format for LLM-assisted conversion of complex mappings."
+    - label: "Data Catalog & Governance"
+      text: "Co-built the bank's data catalog and data governance platform on open-source DataHub, covering 10,000+ objects from 4 internal systems. Built metadata ingestion in Python, data lineage derived from BigQuery and Oracle procedures and Informatica workflows, and automated creation of custom properties, tags, business glossaries and data domains."
+    - label: "Platform Operations on Kubernetes"
+      text: "Deployed and operated the multi-service platform on GKE with Helm charts and hardened Docker images, tuned Kafka topic partitioning and Elasticsearch index sharding, and fixed frontend search bugs with an Nginx sidecar proxy."
+    - label: "Data Warehouse & Cost Allocation"
+      text: "Designed an automated pipeline allocating BigQuery storage and compute costs to the departments using the platform, combining LDAP and IAM group membership with BigQuery metadata. Built the Apache Superset dashboard where business units see their cloud spend, led the Superset upgrade with Ansible, and maintained BigQuery warehouse structures and data models."
+    - label: "Batch ETL Framework"
+      text: "Refactored and optimized core PostgreSQL procedures and functions of the batch loading framework, making selected processing steps up to 10x faster. Added an audit trail on dimension tables and post-load triggers that schedule next runs and verify process dependencies."
+    - label: "Automation & Tooling"
+      text: "Automated Superset dashboard deployment via REST API, built a parser syncing GCP Terraform declarations into PostgreSQL, Service Account key-expiry alerts, an LDAP export for GCP IAM group mapping, and a Flask documentation site published by GitLab CI/CD."
 
 - company: "DXC Technology"
   position: "Database Developer"
   start: "07.2023"
   end: "05.2024"
   intro: >-
-    Delivered custom billing solutions for enterprise clients on Oracle Database and Oracle APEX.
-  highlights:
-    - title: "Billing Solutions"
-      summary: "End-to-end billing account setup for enterprise clients."
-      bullets:
-        - "Managed billing account setup: Oracle functions, procedures and views for new accounts."
-        - "Built billing management UIs, complex analytical queries and reporting dashboards in Oracle APEX."
-        - "Refactored legacy code in the internal framework to improve processing speed."
+    Moved from analytics into database development, delivering custom billing solutions for enterprise clients.
+  points:
+    - label: "Billing Solutions"
+      text: "Set up billing accounts for new enterprise clients with Oracle functions, procedures and views, and built billing management UIs and reporting dashboards in Oracle APEX."
+    - label: "Code Optimization"
+      text: "Refactored legacy PL/SQL in the internal billing framework to speed up processing, and wrote complex analytical queries."
 
 - company: "BOŚ Bank"
   position: "Data Analyst | Credit Risk Analyst"
   start: "09.2022"
   end: "06.2023"
   intro: >-
-    First data role; quickly took over technical and automation tasks for the team.
-  highlights:
-    - title: "Credit Risk Data & Reporting"
-      summary: "Data preparation and reporting for new credit risk models."
-      bullets:
-        - "Prepared large datasets for new credit risk models and automated recurring reports."
-        - "Built analytical reports in SQL, PL/SQL and T-SQL on Oracle and SQL Server."
-        - "Analysis and model documentation in Python and R."
+    My first data role, where I quickly became a reliable member of the team my manager could count on.
+  points:
+    - label: "Credit Risk Data"
+      text: "Prepared large datasets for new credit risk models and automated recurring reports."
+    - label: "Reporting & Analysis"
+      text: "Built analytical reports in SQL, PL/SQL and T-SQL on Oracle and SQL Server, and wrote model analyses and documentation in Python and R."

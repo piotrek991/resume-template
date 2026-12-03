@@ -575,7 +575,13 @@ ul { padding: 0; list-style: none; }
   .cert-name { font-size: .9rem; }
   .cert-issuer { font-size: .78rem; }
 
-  .cards, .skill-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  // Single column in print: ATS parsers read multi-column PDFs out of order.
+  .cards, .skill-grid { grid-template-columns: minmax(0, 1fr); }
+  .cards { gap: .6rem; }
+  .card { padding: 0; border: none; border-radius: 0; }
+  .card .tags { padding-top: 4px; }
+  .tags { margin-top: 6px; gap: 4px; }
+  .tag { padding: 1px 8px; font-size: .75rem; }
 
   .page-footer { padding: .4rem 0 0; margin-bottom: 0; border-top-width: 2px; }
   .footer-line { font-size: .68rem; line-height: 1.3; }
@@ -590,6 +596,17 @@ ul { padding: 0; list-style: none; }
 
   .card, .skill-cat, .expandable, .item-head, .tags { break-inside: avoid; }
   .section-header { break-after: avoid; }
+
+  // Chrome writes positioned elements into the PDF after normal content, so ATS parsers read
+  // bullets and expandable headings out of order. Keep everything static in print.
+  .expandable > summary { position: static; }
+  .bullets li { position: static; }
+  .bullets li::before {
+    position: static;
+    display: inline-block;
+    vertical-align: .15em;
+    margin: 0 9px 0 -15px;   // -15 + 6 width + 9 = 0: text still starts at the 18px padding
+  }
 
   .card:hover { box-shadow: none; transform: none; }
   a { text-decoration: none !important; }
