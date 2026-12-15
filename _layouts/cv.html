@@ -70,6 +70,11 @@
   <hr class="rule">
   <p class="summary">{{ d.meta.intro }}</p>
 
+  <h2>{{ C.skills }}</h2>
+  <ul>
+    {% for s in d.skills.cv_list %}<li><strong>{{ s.name }}:</strong> {{ s.items }}</li>{% endfor %}
+  </ul>
+
   <h2>{{ L.experience }}</h2>
   {% for job in d.experience %}
   <div class="job">
@@ -91,11 +96,6 @@
     <li><strong>{{ g.name }}:</strong>
       {% for c in g.items %}<a href="{{ c.url }}">{{ c.name }}{% if c.code %} {{ c.code }}{% endif %}</a>{% unless forloop.last %} | {% endunless %}{% endfor %}</li>
     {% endfor %}
-  </ul>
-
-  <h2>{{ C.skills }}</h2>
-  <ul>
-    {% for s in d.skills.cv_list %}<li><strong>{{ s.name }}:</strong> {{ s.items }}</li>{% endfor %}
   </ul>
 
   <h2>{{ L.projects }}</h2>
